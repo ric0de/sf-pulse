@@ -1,0 +1,7 @@
+interview-credentials.json
+node_modules/
+venv/
+__pycache__/
+
+# Just good practice
+.env
